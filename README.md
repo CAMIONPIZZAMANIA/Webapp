@@ -36,8 +36,15 @@ tsconfig.json
 package.json
 ```
 
-The application uses the Next.js App Router. The splash screen and navigation are currently implemented in the client-side home page; shared document metadata and viewport settings are defined in the root layout.
+## Brand assets
+
+The splash screen uses the official assets hosted by the Camion Pizza Mania website:
+
+- Logo: https://camionpizzamania.ch/assets/imgs/logo.png
+- Dark background texture: https://camionpizzamania.ch/assets/imgs/style-4-dark.png
+
+These assets are referenced remotely rather than copied into the repository. The browser therefore needs access to the source website to load them.
 
 ## Design implementation status
 
-The current screen is a first-pass implementation of the Figma mobile splash screen and bottom navigation. The original Figma image assets still need to be integrated to match the source design accurately. Calendar, pizza management and settings screens remain to be implemented.
+The splash screen and bottom navigation are a first-pass implementation of the Figma mobile design. Calendar, pizza management and settings screens remain to be implemented.
