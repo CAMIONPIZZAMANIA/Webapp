@@ -6,7 +6,7 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
-html, body, #root { width: 100%; min-width: 320px; min-height: 100%; margin: 0; }
+html, body { width: 100%; min-width: 320px; min-height: 100%; margin: 0; }
 body { min-height: 100svh; }
 button { font: inherit; }
 .app-shell {
@@ -25,38 +25,31 @@ button { font: inherit; }
   display: grid;
   place-items: center;
   overflow: hidden;
-  background:
-    radial-gradient(ellipse at 48% 44%, rgb(75 71 66 / 36%), transparent 52%),
-    radial-gradient(ellipse at 20% 12%, rgb(255 255 255 / 5%), transparent 34%),
-    repeating-linear-gradient(122deg, rgb(255 255 255 / 1.8%) 0 1px, transparent 1px 4px),
-    linear-gradient(145deg, #262422, #11100f 68%, #211f1d);
+  background-color: #171615;
+  background-image:
+    linear-gradient(180deg, rgb(0 0 0 / 18%), rgb(0 0 0 / 42%)),
+    url("https://camionpizzamania.ch/assets/imgs/style-4-dark.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 .brand-mark {
-  width: min(92%, 412px);
+  width: min(88%, 360px);
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 8px;
-  text-align: center;
+  justify-content: center;
   opacity: 0;
   transform: scale(.96);
   transition: opacity 1.2s ease, transform 1.2s ease;
-  color: #f8f7f5;
 }
 .brand-mark--visible { opacity: 1; transform: scale(1); }
-.brand-kicker {
-  font-size: clamp(17px, 5vw, 26px);
-  font-weight: 700;
-  letter-spacing: .17em;
+.brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 42svh;
+  object-fit: contain;
 }
-.brand-name {
-  font-family: "Brush Script MT", "Segoe Script", cursive;
-  font-size: clamp(76px, 24vw, 124px);
-  font-style: italic;
-  line-height: .95;
-  letter-spacing: -.07em;
-}
-.brand-since { font-size: 15px; letter-spacing: .48em; }
 .stage-content { position: absolute; inset: auto 0 30px; display: grid; place-items: center; }
 .section-label { margin: 0; font-size: 18px; letter-spacing: .12em; text-transform: uppercase; }
 .bottom-nav {
