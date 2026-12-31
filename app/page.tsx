@@ -23,9 +23,11 @@ export default function HomePage() {
     <main className="app-shell">
       <section className="brand-stage" aria-label="Camion Pizza Mania">
         <div className={`brand-mark ${splashComplete ? "brand-mark--visible" : ""}`}>
-          <span className="brand-kicker">CAMION PIZZA</span>
-          <span className="brand-name">Mania</span>
-          <span className="brand-since">DEPUIS 2012</span>
+          <img
+            className="brand-logo"
+            src="https://camionpizzamania.ch/assets/imgs/logo.png"
+            alt="Camion Pizza Mania"
+          />
         </div>
         <div className="stage-content" aria-live="polite">
           {splashComplete && activeSection !== "pizzas" && (
