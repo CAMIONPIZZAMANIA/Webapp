@@ -1,6 +1,11 @@
 # Camion Pizza Mania — Webapp
 
-React 19 + TypeScript + Vite application.
+React 19 + Next.js App Router + TypeScript.
+
+## Requirements
+
+- Node.js 18.18 or later
+- pnpm
 
 ## Development
 
@@ -9,15 +14,30 @@ pnpm install
 pnpm dev
 ```
 
-## Production build
+The development server listens on `0.0.0.0:3000`.
+
+## Production
 
 ```bash
 pnpm build
-pnpm preview
+pnpm start
 ```
+
+## Project structure
+
+```text
+app/
+├── globals.css
+├── layout.tsx
+└── page.tsx
+next-env.d.ts
+next.config.ts (optional)
+tsconfig.json
+package.json
+```
+
+The application uses the Next.js App Router. The splash screen and navigation are currently implemented in the client-side home page; shared document metadata and viewport settings are defined in the root layout.
 
 ## Design implementation status
 
-The Figma file contains ten mobile frames (Samsung S23 Ultra, 412 × 917) forming a splash sequence. The first nine frames transition automatically after approximately 0.4 seconds, with the final transition after approximately 0.8 seconds. The final frame displays the bottom navigation for Pizzas, Calendar and Settings.
-
-The React shell implements the mobile viewport, splash timing and navigation state. The exact Figma image assets (background texture, logo and navigation icons) still need to be added under `public/assets/` and wired into `src/App.tsx`. The Figma asset download endpoint was unavailable from this execution environment, so this repository currently uses CSS approximations rather than the source artwork.
+The current screen is a first-pass implementation of the Figma mobile splash screen and bottom navigation. The original Figma image assets still need to be integrated to match the source design accurately. Calendar, pizza management and settings screens remain to be implemented.
